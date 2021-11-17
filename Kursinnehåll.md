@@ -10,14 +10,23 @@ konfigurera en CI/CD-plattform, t ex med Jenkins.
 
 # Kursmål
 Efter genomförd kurs skall den studerande ha kunskaper och färdigheter om/i
+
 ● Systematisk programutveckling
+
 ● BDD (Behaviour Driven Development)
+
 ● Testdriven utveckling inklusive JUnit
+
 ● Docker som utvecklingsverktyg
+
 ● Modellering med UML
+
 ● Systemdesign och programuppbyggnad
+
 ● Arkitektur och innehåll i Java EE
+
 ● IntelliJ
+
 ● Grundläggande API-utveckling
 ● Ramverket Spring
 ● GitHub
