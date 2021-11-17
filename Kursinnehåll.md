@@ -28,21 +28,32 @@ Efter genomförd kurs skall den studerande ha kunskaper och färdigheter om/i
 ● IntelliJ
 
 ● Grundläggande API-utveckling
+
 ● Ramverket Spring
+
 ● GitHub
+
 ● Versionshantering
+
 ● Byggservrar
+
 ● Dataintegration
+
 ● Felhantering
+
 ● Självtestande kod
+
 Efter genomförd kurs skall den studerande ha viss kompetens att
+
 ● Självständigt tillämpa kursens kunskaper och färdigheter
 
 # Betygskriterier
 ● Icke Godkänt (IG)
 Den studerande har fullföljt kursen men inte nått alla mål.
+
 ● För Godkänt (G)
 Den studerande har nått samtliga mål för kursen.
+
 ● För Väl Godkänt (VG)
 Den studerande har nått samtliga mål för kursen. Den studerande har dessutom
 god förmåga att självständigt tillämpa, resonera och reflektera kring kursinnehållet
