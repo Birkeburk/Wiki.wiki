@@ -2,9 +2,9 @@
 Webbaserad lagring för versions historik för programutvecklings projekt som använder sig av versionshanterings verktyget Git.
 ### Git
 Ett versionshanterings verktyg som först skapades för att hantera koden till Linux kärnan. Men nu används det världen över för att lagra och dela kod.
+## Linux
 ## DevOps
 DevOps som också står för Development och Operations, strävar efter att minska utvecklings livs cykeln för programvaran. Det betyder att samma team som utvecklar systemet, testar, driftar, integrerar och övervakar systemet i ett automatiserat flöde. Detta gör man för att snabbare nå ut till marknaden med nya produkter/versioner av ett program.
 ## Docker
 ## WSL
-## Linux
 ## Jenkins
