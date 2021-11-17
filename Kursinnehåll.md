@@ -49,11 +49,14 @@ Efter genomförd kurs skall den studerande ha viss kompetens att
 
 # Betygskriterier
 ● Icke Godkänt (IG)
+
 Den studerande har fullföljt kursen men inte nått alla mål.
 
 ● För Godkänt (G)
+
 Den studerande har nått samtliga mål för kursen.
 
 ● För Väl Godkänt (VG)
+
 Den studerande har nått samtliga mål för kursen. Den studerande har dessutom
 god förmåga att självständigt tillämpa, resonera och reflektera kring kursinnehållet
