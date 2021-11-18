@@ -5,10 +5,34 @@ Webbaserad lagring för versions historik för programutvecklings projekt som an
 Ett versionshanterings verktyg som först skapades för att hantera koden till Linux kärnan. Men nu används det världen över för att lagra och dela kod.
 
 ## Linux
-Linux är ett operativsystem, som i största delen består av fri programvara, vilket betyder att användaren får använda, studera, modifiera och sprida vidare programvaran. Det betyder att källkoden för Linux finns tillgänglig för användaren, med vissa restriktioner.
+Linux är i dagligt tal ett operativsystem, som i största delen består av fri programvara, vilket betyder att användaren får använda, studera, modifiera och sprida vidare programvaran. Det betyder att källkoden för Linux finns tillgänglig för användaren, med vissa restriktioner. Men tekniskt sätt så är Linux en liten, men viktig del i operativsystemet, och detta är självaste kärnan.
+
+-Kernel-space är där kärnan rar hand om resurs hantering och pratar med hårdvaran. Kärnan innehåller alla drivrutiner och agerar schemaläggare, som säger till när vilket program får prata med processorn(Och hur många program som får prata samtidigt styrs av vilken processor man har i3-i5-i7-i9). Kärnan styr när processorn pratar med minnet och när saker ska skrivas till hårddisken.
+
+-User-space är där de program som presenteras för användaren.
+
+-Linuxdist är  samling mjukvara som löser specifika problem. T.ex Ubuntu som är till för att byta från windows och mac. Ubuntu används på arbetsdatorer, där man kanske kör spel medans RedHat är till för att köras på servrar.
 
 -Lösenords prompt ger ingen visuell feedback.
+
 -Case sensitive
+
+### Operativsystem
+Det som kallas för operativsystem, är program, drivrutiner och annan mjukvara som gör vår vardag enklare när vi ska använda oss av datorn. All hårdvara som datorn använder behöver drivrutinerna, detta är kod som ger datorn stöd för hårdvaran.
+
+Exempel på operativsystem
+
+-Windows microsoft
+
+-Linux (Ubuntu, RedHat, Kali, Debian)
+
+-Apple iOS
+
+-Apple OSX
+
+-Android
+
+BSD (NetBSD, OpenBSD, FreeBSD)
 
 ### WSL
 WSL står för Windows Subsystem for Linux. Låter användare köra en Linux miljö på en dator med Windows. Kommer också behövas för att använda sig av "Docker".
