@@ -43,4 +43,10 @@ GrundSkillnader mellan VirtualBox och Docker
 ## Jenkins
 
 ## PowerShell
-PowerShell är som bash, en sorts skalprogram som till en början bara användes av Windows. 
+PowerShell är som bash, en sorts skalprogram som till en början bara användes av Windows.
+
+##UI
+User Interface innefattar hur ett program tillåter en användare interagera med programmet, kan vara textbaserat och grafiskt. Detta betyder att alla UI inte är GUI.
+
+### GUI
+Ett Graphical User Interface (grafisk användargränssnitt) är en metod som används för att underlätta interaktionen mellan dator och användaren. Alla GUI är UI.
