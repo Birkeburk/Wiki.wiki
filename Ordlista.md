@@ -20,5 +20,19 @@ Bash är ett av många program som används som kommando tolk, ett skalprogram s
 DevOps som också står för Development och Operations, strävar efter att minska utvecklings livs cykeln för programvaran. Det betyder att samma team som utvecklar systemet, testar, driftar, integrerar och övervakar systemet i ett automatiserat flöde. Detta gör man för att snabbare nå ut till marknaden med nya produkter/versioner av ett program.
 
 ## Docker
+Docker består av öppen källkod, och är en teknik som förser andra program med ett gränssnitt som automatiserar distributionen av andra program genom självständiga containrar. Containrarna kan jämföras med behållare, som paketerar koden för ett program. Dessa containrar innehåller filer, bibliotek och alla beroende som behövs för att köra programet.
 
+GrundSkillnader mellan VirtualBox och Docker
+
+-Fullständig isolering av applikationer från Host OS	Kan dela resurser mellan applikation och OS
+-Varje VM har eget OS	                                Varje container kan dela OS resurser
+-Startar på några minuter	                        Startar på några sekunder
+-Kräver mycket resurser	                                Kräver mindre resurser
+-Svårt att hitta färdigkonfigurerade VM’s	        Finns gott om färdiga containrar
+-Tar ofta mycket plats	                                Tar ofta mindre plats
+-Kan enkelt flytta en VM till en annan Host	        En container förstörs och startas på nytt
+-Tar lång tid att skapa	                                Går snabbt att skapa
 ## Jenkins
+
+## PowerShell
+PowerShell är som bash, en sorts skalprogram som till en början bara användes av Windows. 
