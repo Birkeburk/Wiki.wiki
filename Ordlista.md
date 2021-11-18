@@ -41,6 +41,7 @@ GrundSkillnader mellan VirtualBox och Docker
 -Tar lång tid att skapa | Går snabbt att skapa
 
 ## Jenkins
+Jenkins är en automatiserad server med öppen källkod. Hjälper till med att automatisera mjukvaruutveckling, i form av att kontinuerligt bygga, testa, distribuera och leverera programvara.
 
 ## PowerShell
 PowerShell är som bash, en sorts skalprogram som till en början bara användes av Windows.
