@@ -4,9 +4,11 @@ Webbaserad lagring för versions historik för programutvecklings projekt som an
 Ett versionshanterings verktyg som först skapades för att hantera koden till Linux kärnan. Men nu används det världen över för att lagra och dela kod.
 ## Linux
 Linux är ett operativsystem, som i största delen består av fri programvara, vilket betyder att användaren får använda, studera, modifiera och sprida vidare programvaran. Det betyder att källkoden för Linux finns tillgänglig för användaren, med vissa restriktioner.
+### WSL
+WSL står för Windows Subsystem for Linux. Låter användare köra en Linux miljö på en dator med Windows. Kommer också behövas för att använda sig av "Docker".
 ## DevOps
 DevOps som också står för Development och Operations, strävar efter att minska utvecklings livs cykeln för programvaran. Det betyder att samma team som utvecklar systemet, testar, driftar, integrerar och övervakar systemet i ett automatiserat flöde. Detta gör man för att snabbare nå ut till marknaden med nya produkter/versioner av ett program.
 ## Docker
-## WSL
+
 
 ## Jenkins
