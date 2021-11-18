@@ -25,13 +25,21 @@ Docker består av öppen källkod, och är en teknik som förser andra program m
 GrundSkillnader mellan VirtualBox och Docker
 
 -Fullständig isolering av applikationer från Host OS	Kan dela resurser mellan applikation och OS
+
 -Varje VM har eget OS	                                Varje container kan dela OS resurser
+
 -Startar på några minuter	                        Startar på några sekunder
+
 -Kräver mycket resurser	                                Kräver mindre resurser
+
 -Svårt att hitta färdigkonfigurerade VM’s	        Finns gott om färdiga containrar
+
 -Tar ofta mycket plats	                                Tar ofta mindre plats
+
 -Kan enkelt flytta en VM till en annan Host	        En container förstörs och startas på nytt
+
 -Tar lång tid att skapa	                                Går snabbt att skapa
+
 ## Jenkins
 
 ## PowerShell
