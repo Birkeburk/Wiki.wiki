@@ -35,7 +35,7 @@ Exempel på operativsystem
 BSD (NetBSD, OpenBSD, FreeBSD)
 
 ### WSL
-WSL står för Windows Subsystem for Linux. Låter användare köra en Linux miljö på en dator med Windows. Kommer också behövas för att använda sig av "Docker".
+WSL står för Windows Subsystem for Linux. Låter användare köra en Linux miljö på en dator med Windows. Kommer också behövas för att använda sig av "Docker". Viritualiserar en egen hårddisk där linux installeras.
 
 ### Bash
 Bash är ett av många program som används som kommando tolk, ett skalprogram som kompletterar operativsystemet, bland annat genom att åstadkomma en användarvänlig miljö där användare kan starta program och hantera filer. Bash är en kommando tolk som ingår i GNU-projektet. Vanligt förekommande i Unix liknande operativsystem baserade på fri programvara, t.ex Linux.
