@@ -20,6 +20,10 @@
 
 -df = Display disk space
 
+-free = Display memory usage
+
 -nano = Text redigerare
 
 -man = Manual
+
+-arch = Print machine architecture
