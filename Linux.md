@@ -19,3 +19,5 @@
 -rm = Remove
 
 -nano = Text redigerare
+
+-man = Manual
