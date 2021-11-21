@@ -18,6 +18,8 @@
 
 -rm = Remove
 
+-df = Display disk space
+
 -nano = Text redigerare
 
 -man = Manual
