@@ -18,3 +18,4 @@
 
 -rm = Remove
 
+-nano = Text redigerare
