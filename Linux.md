@@ -12,7 +12,7 @@
 
 -cat = Concatinates files
 
--apt = Packet manager, install packages
+-apt = Advanced package tool, install packages
 
 -sudo = Completes command as root user
 
