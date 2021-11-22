@@ -12,9 +12,7 @@
 
 -cat = Concatinates files
 
--apt = Advanced package tool, install packages
-   Install
-   Remove
+-apt = Advanced package tool, install packages or remove
 
 -sudo = Completes command as root user
 
