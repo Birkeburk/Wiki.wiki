@@ -1,4 +1,4 @@
-## Kommandon
+## Linux
 
 -pwd = Print working directory
 
