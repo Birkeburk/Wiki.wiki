@@ -64,6 +64,14 @@ GrundSkillnader mellan VirtualBox och Docker
 
 -Tar lång tid att skapa | Går snabbt att skapa
 
+### Image
+
+En fil eller mall som innehåller villkoren för en container
+
+### Container
+
+Paketerar koden tillsammans med relaterade konfigurationsfiler, bibliotek och beroenden som behövs för att köra program. Och programmet körs sedan i containern.
+
 ## Jenkins
 Jenkins är en automatiserad server med öppen källkod. Hjälper till med att automatisera mjukvaruutveckling, i form av att kontinuerligt bygga, testa, distribuera och leverera programvara.
 
