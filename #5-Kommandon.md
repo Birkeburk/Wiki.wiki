@@ -39,3 +39,33 @@
 -id = visar vilken användare
 
 -grep = ?
+
+## Git
+
+-git init = Skapar ett git repositori i mappen då står i på din dator
+
+-git add = Lägger till filen till repositorit
+
+-git commit = Gör en commit till repositorit
+
+-git status = Visar vilka filer som har gjorts ändringar i, och vilka man valt ska läggas till git om man pushar
+
+-git log = 
+
+-git push
+
+-git pull
+
+-git merge
+
+-git remote
+
+## Docker
+
+-docker ps
+
+-docker images
+
+-docker run
+
+-docker rm
