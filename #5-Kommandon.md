@@ -27,3 +27,15 @@
 -man = Manual
 
 -arch = Print machine architecture
+
+-top = Visar alla processer som är igång
+
+-ps = visar alla processer som är igång en gång
+
+-whihch = visar var nästa kommando finns lagrad
+
+-whoami = visar vilken användare
+
+-id = visar vilken användare
+
+-grep = ?
