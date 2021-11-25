@@ -28,9 +28,9 @@
 
 -arch = Print machine architecture
 
--top = Visar alla processer som är igång
+-top = Visar alla processer som är igång och uppdateras. Interaktivt.
 
--ps = visar alla processer som är igång en gång
+-ps [aufx] = visar alla processer som är igång just nu. [Visar mer detaljerade saker]
 
 -whihch = visar var nästa kommando finns lagrad
 
@@ -38,7 +38,9 @@
 
 -id = visar vilken användare
 
--grep = ?
+-history = Visar din kommando hisotrik
+
+-grep = Söker efter en string i en angiven fil
 
 ## Git
 
@@ -62,10 +64,14 @@
 
 ## Docker
 
--docker ps
+-docker pull <image> = Hämtar image från dockerhub per default. 
 
--docker images
+-docker ps = Visar vilka containers som är igång
 
--docker run
+-docker rm <id|namn på container> = Tar bort en container
 
--docker rm
+-docker images = Visar alla images som finns hämtade
+
+-docker rmi <id|namn på image> = Tar bort en image
+
+-docker run <image name> = Kör din image i en container 
