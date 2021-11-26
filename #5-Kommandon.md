@@ -1,6 +1,6 @@
 ## Linux
 
--pwd = Print working directory
+- `pwd` = Print working directory
 
 -cd = change directory
 
