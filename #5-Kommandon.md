@@ -2,45 +2,45 @@
 
 - `pwd` = Print working directory
 
--cd = change directory
+- `cd` = change directory
 
--mkdir = make directory
+- `mkdir` = make directory
 
--"ls" List
+- `ls` List
 
--mv = Move
+- `mv` = Move
 
--cat = Concatinates files
+- `cat` = Concatinates files
 
--apt = Advanced package tool, install packages or remove
+- `apt` = Advanced package tool, install packages or remove
 
--sudo = Completes command as root user
+- `sudo` = Completes command as root user
 
--rm = Remove
+- `rm` = Remove
 
--df = Display disk space
+- `df` = Display disk space
 
--free = Display memory usage
+- `free` = Display memory usage
 
--nano = Text redigerare
+- `nano` = Text redigerare
 
--man = Manual
+- `man` = Manual
 
--arch = Print machine architecture
+- `arch` = Print machine architecture
 
--top = Visar alla processer som är igång och uppdateras. Interaktivt.
+- `top` = Visar alla processer som är igång och uppdateras. Interaktivt.
 
--ps [aufx] = visar alla processer som är igång just nu. [Visar mer detaljerade saker]
+- `ps` [aufx] = visar alla processer som är igång just nu. [Visar mer detaljerade saker]
 
--whihch = visar var nästa kommando finns lagrad
+- `whihch` = visar var nästa kommando finns lagrad
 
--whoami = visar vilken användare
+- `whoami` = visar vilken användare
 
--id = visar vilken användare
+- `id` = visar vilken användare
 
--history = Visar din kommando hisotrik
+- `history` = Visar din kommando hisotrik
 
--grep = Söker efter en string i en angiven fil
+- `grep` = Söker efter en string i en angiven fil
 
 ## Git
 
