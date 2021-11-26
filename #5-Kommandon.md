@@ -2,13 +2,13 @@
 
 - `pwd` = Print working directory
 
-- `cd` = change directory
+- `cd` = Byter plats till angiven map 
 
-- `mkdir` = make directory
+- `mkdir` = Skapar ny map
 
-- `ls` List
+- `ls` = Listar mappar/filer i nuvarande map
 
-- `mv` = Move
+- `mv` = Flytta eller byta namn på filer/mappar
 
 - `cat` = Concatinates files
 
@@ -52,9 +52,9 @@
 
 - `git status` = Visar vilka filer som har gjorts ändringar i, och vilka man valt ska läggas till git om man pushar
 
-- `git log` = 
+- `git log` = Visar commit loggar
 
-- `git push`
+- `git push` = Pushar gjorda commits till github
 
 - `git pull`
 
