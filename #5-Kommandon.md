@@ -62,6 +62,10 @@
 
 -git remote
 
+-git clone
+
+-git diff
+
 ## Docker
 
 -docker pull <image> = Hämtar image från dockerhub per default. 
