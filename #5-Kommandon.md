@@ -44,38 +44,38 @@
 
 ## Git
 
--git init = Skapar ett git repositori i mappen då står i på din dator
+- `git init` = Skapar ett git repositori i mappen då står i på din dator
 
--git add = Lägger till filen till repositorit
+- `git add` = Lägger till filen till repositorit
 
--git commit = Gör en commit till repositorit
+- `git commit` = Gör en commit till repositorit
 
--git status = Visar vilka filer som har gjorts ändringar i, och vilka man valt ska läggas till git om man pushar
+- `git status` = Visar vilka filer som har gjorts ändringar i, och vilka man valt ska läggas till git om man pushar
 
--git log = 
+- `git log` = 
 
--git push
+- `git push`
 
--git pull
+- `git pull`
 
--git merge
+- `git merge`
 
--git remote
+- `git remote`
 
--git clone
+- `git clone`
 
--git diff
+- `git diff`
 
 ## Docker
 
--docker pull <image> = Hämtar image från dockerhub per default. 
+- `docker pull <image>` = Hämtar image från dockerhub per default. 
 
--docker ps = Visar vilka containers som är igång
+- `docker ps` = Visar vilka containers som är igång
 
--docker rm <id|namn på container> = Tar bort en container
+- `docker rm <id|namn på container>` = Tar bort en container
 
--docker images = Visar alla images som finns hämtade
+- `docker images` = Visar alla images som finns hämtade
 
--docker rmi <id|namn på image> = Tar bort en image
+- `docker rmi <id|namn på image>` = Tar bort en image
 
--docker run <image name> = Kör din image i en container 
+- `docker run <image name>` = Kör din image i en container 
