@@ -1,8 +1,8 @@
 ### Skapa ssh-nyckel
 Först genererar vi en ssh-nyckel
-´´´shell
-ssh-keygen
-´´´
+
+    ssh-keygen
+
 
 
 ### Koppla github repo till lokalt repo/mapp
