@@ -33,4 +33,3 @@ Sen kan vi pusha ändraingen så den hamnar på github
 
     git push -u origin main (Används bara första gången annars "git push")
 
-Hej pappa
