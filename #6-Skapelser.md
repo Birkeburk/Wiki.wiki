@@ -41,6 +41,48 @@ Först skapade jag ett projekt i IntelliJ som printar ett meddelande.
 
 Sen generarar jag en artifakt
 
+Vi navigerar till
+
+`File` `Project Structure` `Artifacts` `+` `JAR` `From modules with dependencies`
+
+Sen väljer vi vilken som är vår huvud klass
+
+`Main`
+
+Sen navigerar vi till
+
+`Build` `Build Artifacts` `Build`
+
+Som skapar en .jar fil av programmet
+
+Sen skapar vi en Dockerfile i program mappen
+
+`nano Dockerfile`
+
+I denna filen skriver vi
+
+```
+FROM openjdk:16
+
+COPY out/artifacts/JavaGitdemo_java/JavaGitdemo.jar /opt/JavaGitdemo.jar
+
+WORKDIR /opt
+
+CMD java -jar JavaGitdemo.jar
+```
+
+Sen så bygger jag en docker images
+
+`docker build -t (namn i lowercase) .`
+
+Vi kan ge den en TAG
+
+`docker tag (namn) (namn:tag)`
+
+För att köra våran image i en container
+
+`docker run --rm (namn)`
+
 ### Skapa en .gitignore
 
 Först skapar vi en ny fil som heter `.gitignore`
