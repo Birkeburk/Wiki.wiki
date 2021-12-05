@@ -81,7 +81,7 @@ Vi kan ge den en TAG
 
 För att köra våran image i en container
 
-`docker run --rm (namn)`
+`docker run -i --rm (namn)`
 
 ### Skapa en .gitignore
 
