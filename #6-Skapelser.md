@@ -40,3 +40,24 @@ Sen kan vi pusha ändraingen så den hamnar på github
 Först skapade jag ett projekt i IntelliJ som printar ett meddelande.
 
 Sen generarar jag en artifakt
+
+### Skapa en .gitignore
+
+Först skapar vi en ny fil som heter `.gitignore`
+
+I den här filen lägger vi in mappar och filer vi vill att git ska ignorera, detta är 
+oftast saker som är specifika för just min användare
+
+I detta fallet skriver vi in `.idea` i filen
+
+Sen måste vi lägga till .gitignore till github
+
+`git add .gitignore`
+
+Sen commitar vi ändringen
+
+`git commit -m "Lade till en .gitignore fil"`
+
+Och sedan skickar vi ändringen till github
+
+`git push`
