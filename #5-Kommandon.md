@@ -71,7 +71,7 @@
 
 - `git checkout` = Byter till en annan branch/Skapar ny branch och byter till den branchen
 
--`git rebase` = Tar bort mina ändringar ocg lägger på ändringar i given branch och lägger på mina ändringar ovanför igen
+- `git rebase` = Tar bort mina ändringar ocg lägger på ändringar i given branch och lägger på mina ändringar ovanför igen
 
 ## Docker
 
