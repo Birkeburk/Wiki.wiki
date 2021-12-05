@@ -42,6 +42,7 @@
 
 - `grep` = Söker efter en string i en angiven fil
 
+- `alias` = Kan byta namn på kommandon
 ## Git
 
 - `git init` = Skapar ett git repositori i mappen då står i på din dator
@@ -56,15 +57,21 @@
 
 - `git push` = Pushar gjorda commits till github
 
-- `git pull`
+- `git pull` = Hämtar gjorda ändringar till lokalt repo från github
 
-- `git merge`
+- `git merge` = Slår ihop två stycken branches till en
 
-- `git remote`
+- `git remote` = Kopplar lokalt repo till github repo så datorn vet var den ska skicka ändringar
 
-- `git clone`
+- `git clone` = Klonar ett repo från github
 
-- `git diff`
+- `git diff` = Kollar skillnaden mellan commits, filer och branches
+
+- `git branch` = Skapar en branch/Listar alla branches
+
+- `git checkout` = Byter till en annan branch/Skapar ny branch och byter till den branchen
+
+-`git rebase` = Tar bort mina ändringar ocg lägger på ändringar i given branch och lägger på mina ändringar ovanför igen
 
 ## Docker
 
