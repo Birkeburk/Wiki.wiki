@@ -86,3 +86,5 @@
 - `docker rmi <id|namn på image>` = Tar bort en image
 
 - `docker run <image name>` = Kör din image i en container 
+
+- `docker build` = Bygger en image av en Dockerfile
