@@ -84,45 +84,45 @@ User Interface innefattar hur ett program tillåter en användare interagera med
 ### GUI
 Ett Graphical User Interface (grafisk användargränssnitt) är en metod som används för att underlätta interaktionen mellan dator och användaren. Alla GUI är UI.
 
-# Webben
+## Webben
 
-# HTTP
+### HTTP
 Hypertext Transfer Protocol är ett kommunikationsprotokoll som används för att ladda websidor på World Wide Web (WWW) 
 
-# HTTPS
+### HTTPS
 Hypertext Transfer Protocol Secure är ett kommunikationsprotokoll som använder sig av kryptering för att skicka data
 
-# SSL
+### SSL
 Secure Sockets Layer säkerhetsprotokoll utvecklat av Netscape och användes för att kryptera data mellan olika enheter. Nu mera ersatt av TSL
 
-# TLS
+### TLS
 Transport Layer Security är ett kryptografiskt kommunikationsprotokoll som är en öppen standard för säkert utbyte av krypterad data
 
-# API
+### API
 Application Programming Interface, ett strikt protokoll för program att prata med andra program
 
-# REST
+### REST
 Representational State Transfer, arkitektur som beskriver hur maskin till maskin kommunikation kan tillhandhållas med via web teknologi
 
-# CRUD
+### CRUD
 Create Read Update Delete, vanliga operationer för data hantering
 
-# SOAP
+### SOAP
 Simple Object Access Protocol, ersatts för det mesta av REST, men används i vissa miljöer, ofta java (Banker)
 
-# JSON
+### JSON
 JavaScript Object Notation, testbaserat format som används för att utbyta data.
 
-# YAML
+### YAML
 Språk som används för att föra över data, används ofta i konfigurationsfiler
 
-# CSS
+### CSS
 Cascading Style Sheet, ett språk som beskriver presentationsstilen för ett strukturerat dokument
 
-# XML
+### XML
 Extensible Markup Language, universellt och utbyggbart märksspråk
 
-# HTML och XHTML
+### HTML och XHTML
 Märksspråk
 
 # JavaScript
