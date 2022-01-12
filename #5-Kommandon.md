@@ -46,6 +46,9 @@
 
 - `curl` = För över data till eller från en server, när man använder något av det stöttade protokoll
 
+- `ls -a | grep '^\.'` = 
+
+
 ## Git
 
 - `git init` = Skapar ett git repositori i mappen då står i på din dator
