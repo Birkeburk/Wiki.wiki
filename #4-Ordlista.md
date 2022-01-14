@@ -122,6 +122,12 @@ Cascading Style Sheet, ett språk som beskriver presentationsstilen för ett str
 ### XML
 Extensible Markup Language, universellt och utbyggbart märksspråk
 
+### HTTP - metoder
+Indikerar olika önskade åtgärder (POST, GET, mm)
+
+### HTTPs statuskoder
+Status koder som indikerar om en förfrågan har varit lyckad.
+
 ### HTML och XHTML
 Märksspråk
 
